@@ -3,7 +3,7 @@
  "package": "dss_python_backend",
  "version": "1.0.0",
  "title": "مكتبة dss_python_backend للغة APL",
- "description": "مكتبة dss_python_backend للغة APL. كلمات عربية للغة APL تلف حزمة dss_python_backend.",
+ "description": "روابط منخفضة المستوى لمحرّك DSS بأسماء عربية: إدارة الأحداث والاستدعاءات.",
  "entry": "dss_python_backend_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
